@@ -5,9 +5,9 @@
     "oid": "639c7b31688b40116713d38fdb7ea1a2fd02d81c"
   },
   "mexcool/claude-code-toolkit": {
-    "added": 7173,
-    "deleted": 2701,
-    "oid": "02bae9aa18ee82a566ec7d3c1a16182be9cd19cf"
+    "added": 7289,
+    "deleted": 2728,
+    "oid": "f3d8eb0d7168587858766332af65bcaf07141a77"
   },
   "mexcool/coursera-ml-andrew-ng": {
     "added": 31254,
@@ -27,7 +27,7 @@
   "mexcool/mexcool": {
     "added": 3562,
     "deleted": 4,
-    "oid": "de9a490418dff144df0e93ce968afebd7b808f51"
+    "oid": "489c512e44caca71002cfc915395ca4a390f6a5c"
   },
   "mexcool/simplelogin-cli": {
     "added": 14189,
