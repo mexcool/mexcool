@@ -15,9 +15,9 @@
     "oid": "aaeeb40c2f38cb50699061f0af4900f701b83573"
   },
   "mexcool/herdr-extensions": {
-    "added": 2447,
-    "deleted": 579,
-    "oid": "7d39af09e67b69138c76614bcf66916c2fc066b3"
+    "added": 2472,
+    "deleted": 592,
+    "oid": "67f06fa451a27e6f7c57dc4e95eb205ccd5ec691"
   },
   "mexcool/homebrew-tap": {
     "added": 0,
@@ -27,7 +27,7 @@
   "mexcool/mexcool": {
     "added": 3562,
     "deleted": 4,
-    "oid": "0d509b5893aa1f046d1958de178aa4208448d941"
+    "oid": "4179bafe45b802f0a6e9069a11f7964173c00c40"
   },
   "mexcool/simplelogin-cli": {
     "added": 14189,
