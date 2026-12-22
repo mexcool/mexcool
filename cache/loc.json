@@ -27,12 +27,12 @@
   "mexcool/mexcool": {
     "added": 3562,
     "deleted": 4,
-    "oid": "595701a53381262176aacc9c27455e37086f57cf"
+    "oid": "96704b5fc2c941b40837fbddbab1c57f90c124f0"
   },
   "mexcool/simplelogin-cli": {
-    "added": 14189,
-    "deleted": 1858,
-    "oid": "430f54ca35d0fd34fa59e42abd75286c29ed8069"
+    "added": 14190,
+    "deleted": 1859,
+    "oid": "d4eb4254f2dd3a5c9c1aff20729da9e66b293708"
   },
   "mexcool/table-converter": {
     "added": 301,
