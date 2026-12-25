@@ -5,9 +5,9 @@
     "oid": "639c7b31688b40116713d38fdb7ea1a2fd02d81c"
   },
   "mexcool/claude-code-toolkit": {
-    "added": 7300,
-    "deleted": 2733,
-    "oid": "a1039dd7f2b7aedc422ea6b60a921d11b1d7c665"
+    "added": 7373,
+    "deleted": 2743,
+    "oid": "59386a2b5fa6e8d32d67213a531be5fa75dca21f"
   },
   "mexcool/coursera-ml-andrew-ng": {
     "added": 31254,
@@ -15,9 +15,9 @@
     "oid": "aaeeb40c2f38cb50699061f0af4900f701b83573"
   },
   "mexcool/herdr-extensions": {
-    "added": 2472,
-    "deleted": 592,
-    "oid": "67f06fa451a27e6f7c57dc4e95eb205ccd5ec691"
+    "added": 2511,
+    "deleted": 601,
+    "oid": "2ab03520a7e6c58297d9b5e1f4cbe8a978268e35"
   },
   "mexcool/homebrew-tap": {
     "added": 0,
@@ -27,7 +27,7 @@
   "mexcool/mexcool": {
     "added": 3562,
     "deleted": 4,
-    "oid": "926583b887763067a3576a967f6099a521cec19b"
+    "oid": "3e19fb9988ff299777e17cb6c54f9fbbb63630cb"
   },
   "mexcool/simplelogin-cli": {
     "added": 14190,
